@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "version": 23,
+ "version": 24,
  "providers": [
   {
    "key": "1password",
@@ -681,9 +681,20 @@
    "logo": "logos/microsoft365.png"
   },
   {
+   "key": "microsoftsolitaire",
+   "name": "Microsoft Solitaire",
+   "logo": "logos/microsoftsolitaire.png",
+   "cancel": "https://account.microsoft.com/services"
+  },
+  {
    "key": "mubi",
    "name": "MUBI",
    "logo": "logos/mubi.png"
+  },
+  {
+   "key": "mullvad",
+   "name": "Mullvad",
+   "logo": "logos/mullvad.png"
   },
   {
    "key": "museumkaart",
